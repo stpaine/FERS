@@ -1,8 +1,8 @@
 # FERS documentation
 
-User guides live in [wiki/](wiki/). The wiki workflow copies these tracked pages to the repository's GitHub wiki. API documentation is generated from source comments and the project READMEs using [Doxyfile](Doxyfile).
+User guides live in [wiki/](wiki/). The wiki workflow copies these tracked pages to the repository's GitHub wiki. API documentation is generated locally for development from source comments and the project READMEs using [Doxyfile](Doxyfile).
 
-## Build API documentation
+## Build API documentation locally
 
 Install Doxygen and Graphviz, then run from the repository root:
 

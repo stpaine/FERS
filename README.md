@@ -2,7 +2,6 @@
 
 [![Core CI](https://github.com/stpaine/FERS/actions/workflows/core.yml/badge.svg)](https://github.com/stpaine/FERS/actions/workflows/core.yml)
 [![UI CI](https://github.com/stpaine/FERS/actions/workflows/ui.yml/badge.svg)](https://github.com/stpaine/FERS/actions/workflows/ui.yml)
-[![Documentation](https://github.com/stpaine/FERS/actions/workflows/docs.yml/badge.svg)](https://github.com/stpaine/FERS/actions/workflows/docs.yml)
 [![GitHub issues](https://img.shields.io/github/issues/stpaine/FERS.svg)](https://github.com/stpaine/FERS/issues)
 [![License: GPL v2](https://img.shields.io/badge/License-GPLv2-blue.svg)](https://github.com/stpaine/FERS/blob/master/LICENSE)
 
@@ -29,9 +28,8 @@ semi-independent packages.
 - **Advanced Data Export:** Write receiver results to HDF5 for offline analysis or stream paced VITA 49.2 UDP signal
   and context packets to external consumers.
 - **Geographic Visualization:** Generate KML files from scenarios for accurate visualization in tools like Google Earth.
-- **Modern Documentation:** A continuously updated and
-  deployed [documentation site](https://davidbits.github.io/FERS/)
-  with a searchable interface, generated directly from the source code.
+- **Documentation:** [User guides](https://github.com/stpaine/FERS/wiki) and locally generated
+  [API documentation](https://github.com/stpaine/FERS/blob/master/docs/README.md) for development.
 - **Unified Schema:** A central XML schema ensures consistency and serves as the single source of truth for scenarios
   across the simulator and the UI.
 
