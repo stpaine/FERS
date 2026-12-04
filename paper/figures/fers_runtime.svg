@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="610" viewBox="0 0 900 610" role="img" aria-labelledby="title desc">
+  <title id="title">FERS library runtime from scheduling to receiver data</title>
+  <desc id="desc">A hybrid event and sample scheduler coordinates transmitter activity and receiver windows, advancing active continuous sources between events. Pulsed, CW, FMCW and SFCW source models contribute through common propagation and receiver processing to timestamped I/Q blocks. Dashed arrows denote scheduling and solid arrows denote the signal path.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: "Open Sans", sans-serif; fill: #142b40; text-anchor: middle; }
+      .label { font-size: 24px; font-weight: 600; }
+      .detail { font-size: 21px; }
+      .source { fill: #f5f8fb; stroke: #526b80; stroke-width: 1.8; }
+      .signal { fill: none; stroke: #334155; stroke-width: 2; marker-end: url(#arrow); }
+      .schedule { fill: none; stroke: #526b80; stroke-width: 2; stroke-dasharray: 6 5; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="900" height="610" fill="white"/>
+  <rect x="20" y="15" width="860" height="100" rx="9" fill="#dfedf7" stroke="#3e6582" stroke-width="2"/>
+  <text class="label" x="450" y="46">Hybrid event/sample scheduler</text>
+  <text class="detail" x="450" y="75">Events: transmitter activity and receiver windows</text>
+  <text class="detail" x="450" y="101">Between events: advance active continuous sources</text>
+  <path class="schedule" d="M122.5 115 V150"/>
+  <path class="schedule" d="M342.5 115 V150"/>
+  <path class="schedule" d="M562.5 115 V150"/>
+  <path class="schedule" d="M782.5 115 V150"/>
+
+  <rect class="source" x="20" y="150" width="205" height="100" rx="8"/>
+  <text class="label" x="122.5" y="180">Pulsed</text>
+  <text class="detail" x="122.5" y="210">Finite waveform</text>
+  <text class="detail" x="122.5" y="236">Receive windows</text>
+  <rect class="source" x="240" y="150" width="205" height="100" rx="8"/>
+  <text class="label" x="342.5" y="180">CW</text>
+  <text class="detail" x="342.5" y="210">Sampled envelope</text>
+  <text class="detail" x="342.5" y="236">or generated tone</text>
+  <rect class="source" x="460" y="150" width="205" height="100" rx="8"/>
+  <text class="label" x="562.5" y="180">FMCW</text>
+  <text class="detail" x="562.5" y="210">Sampled envelope</text>
+  <text class="detail" x="562.5" y="236">or generated chirp</text>
+  <rect class="source" x="680" y="150" width="205" height="100" rx="8"/>
+  <text class="label" x="782.5" y="180">SFCW</text>
+  <text class="detail" x="782.5" y="210">Tone schedule</text>
+  <text class="detail" x="782.5" y="236">Dwell and sweep</text>
+
+  <path class="signal" d="M122.5 250 V275 H180 V300"/>
+  <path class="signal" d="M342.5 250 V300"/>
+  <path class="signal" d="M562.5 250 V300"/>
+  <path class="signal" d="M782.5 250 V275 H720 V300"/>
+  <rect x="140" y="300" width="620" height="90" rx="9" fill="#eef4f7" stroke="#3e6582" stroke-width="2"/>
+  <text class="label" x="450" y="328">Shared signal propagation</text>
+  <text class="detail" x="450" y="354">Path geometry · delay · antenna gain · phase</text>
+  <text class="detail" x="450" y="379">Direct and target-reflected paths</text>
+  <path class="signal" d="M450 390 V420"/>
+  <rect x="140" y="420" width="620" height="90" rx="9" fill="#eef4f7" stroke="#3e6582" stroke-width="2"/>
+  <text class="label" x="450" y="448">Receiver processing</text>
+  <text class="detail" x="450" y="474">Coherent sum and mode formation</text>
+  <text class="detail" x="450" y="499">Filter / rate conversion · thermal noise</text>
+  <path class="signal" d="M450 510 V540"/>
+  <rect x="140" y="540" width="620" height="55" rx="8" fill="#eef5ee" stroke="#607b60" stroke-width="1.8"/>
+  <text class="label" x="450" y="575">Timestamped I/Q blocks and metadata</text>
+</svg>

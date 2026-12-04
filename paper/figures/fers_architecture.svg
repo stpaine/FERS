@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="570" viewBox="0 0 900 570" role="img" aria-labelledby="title desc">
+  <title id="title">FERS shared simulation engine and receiver-output workflow</title>
+  <desc id="desc">Command-line and desktop clients access a shared simulation engine through the C interface, which also supports library embedding. A hybrid event and sample runtime combines waveform modes through common propagation and receiver processing. HDF5 files and the FERS VITA profile carry data and metadata to research analysis and live consumers.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: "Open Sans", sans-serif; fill: #142b40; text-anchor: middle; }
+      .label { font-size: 24px; font-weight: 600; }
+      .detail { font-size: 21px; }
+      .box { fill: #f5f8fb; stroke: #526b80; stroke-width: 1.8; }
+      .line { fill: none; stroke: #334155; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="900" height="570" fill="white"/>
+  <g>
+    <rect class="box" x="20" y="15" width="260" height="65" rx="8"/>
+    <rect class="box" x="320" y="15" width="260" height="65" rx="8"/>
+    <rect class="box" x="620" y="15" width="260" height="65" rx="8"/>
+    <text class="label" x="150" y="44">Command line</text>
+    <text class="detail" x="150" y="68">Scripted experiments</text>
+    <text class="label" x="450" y="44">Desktop application</text>
+    <text class="detail" x="450" y="68">Scenario editor</text>
+    <text class="label" x="750" y="44">Library embedding</text>
+    <text class="detail" x="750" y="68">Supported C API</text>
+    <path class="line" d="M150 80 V115"/>
+    <path class="line" d="M450 80 V115"/>
+    <path class="line" d="M750 80 V115"/>
+    <rect x="20" y="115" width="860" height="65" rx="8" fill="#dfedf7" stroke="#3e6582" stroke-width="2"/>
+    <text class="label" x="450" y="144">C interface</text>
+    <text class="detail" x="450" y="168">Shared scenario and simulation access</text>
+    <path class="line" d="M600 180 V215"/>
+  </g>
+  <g>
+    <rect class="box" x="20" y="250" width="245" height="125" rx="8"/>
+    <text class="label" x="142.5" y="282">Scenario inputs</text>
+    <text class="detail" x="142.5" y="316">XML / JSON</text>
+    <text class="detail" x="142.5" y="347">Waveform samples</text>
+    <path class="line" d="M265 312 H305"/>
+    <rect x="305" y="215" width="575" height="185" rx="10" fill="#eef4f7" stroke="#3e6582" stroke-width="2.2"/>
+    <text class="label" x="592.5" y="244">Shared simulation engine</text>
+    <rect x="325" y="260" width="535" height="49" rx="5" fill="white" stroke="#91a5b5"/>
+    <text class="detail" x="592.5" y="291">Hybrid event/sample runtime</text>
+    <path class="line" d="M592.5 309 V330"/>
+    <rect x="325" y="330" width="535" height="55" rx="5" fill="white" stroke="#91a5b5"/>
+    <text class="detail" x="592.5" y="353">Signal propagation</text>
+    <text class="detail" x="592.5" y="376">Receiver processing</text>
+    <path class="line" d="M445 400 V420"/>
+    <path class="line" d="M745 400 V420"/>
+  </g>
+  <g>
+    <rect x="305" y="420" width="275" height="65" rx="8" fill="#eef5ee" stroke="#607b60" stroke-width="1.8"/>
+    <rect x="605" y="420" width="275" height="65" rx="8" fill="#eef5ee" stroke="#607b60" stroke-width="1.8"/>
+    <text class="label" x="442.5" y="447">HDF5 files</text>
+    <text class="detail" x="442.5" y="472">I/Q and metadata</text>
+    <text class="label" x="742.5" y="447">VITA 49.2 UDP</text>
+    <text class="detail" x="742.5" y="472">Signal + context</text>
+    <path class="line" d="M442.5 485 V505"/>
+    <path class="line" d="M742.5 485 V505"/>
+    <rect class="box" x="305" y="505" width="575" height="50" rx="8"/>
+    <text class="label" x="592.5" y="537">Research analysis and live consumers</text>
+  </g>
+</svg>
