@@ -92,17 +92,11 @@ cmake --install build/release
 
 ## Documentation
 
-The source code documentation is automatically built and deployed to our [GitHub Pages site](https://davidbits.github.io/FERS/). If you wish to build it locally, you will need **Doxygen** and **Graphviz** installed.
-
-### Configure with documentation enabled:
+API documentation is generated locally for development. Install **Doxygen** and **Graphviz**, then run from the repository root:
 
 ```bash
-cmake --preset release -DFERS_BUILD_DOCS=ON
+cmake -S . -B build/docs -DFERS_DOCS_ONLY=ON -DFERS_BUILD_DOCS=ON
+cmake --build build/docs --target doc
 ```
 
-### Build the `doc` target:
-```bash
-cmake --build --preset release --target doc
-```
-
-The HTML output will be generated in the `build/release/docs/html/` directory. You can open `index.html` in your browser to view the documentation.
+Open `build/docs/docs/html/index.html` in your browser. See the [documentation guide](https://github.com/stpaine/FERS/blob/master/docs/README.md) for adding the `doc` target to an existing core build.
